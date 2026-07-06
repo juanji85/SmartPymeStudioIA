@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Empleado",
+  "type": "object",
+  "required": [
+    "rut",
+    "nombre",
+    "estado"
+  ],
+  "properties": {
+    "rut": {
+      "type": "string"
+    },
+    "nombre": {
+      "type": "string",
+      "minLength": 2
+    },
+    "cargo": {
+      "type": "string"
+    },
+    "area": {
+      "type": "string"
+    },
+    "telefono": {
+      "type": "string"
+    },
+    "correo": {
+      "type": "string",
+      "format": "email"
+    },
+    "codigo_biometrico": {
+      "type": "string"
+    },
+    "estado": {
+      "type": "string",
+      "enum": [
+        "Activo",
+        "Inactivo"
+      ]
+    }
+  }
+}

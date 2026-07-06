@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartPyme Studio IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">SP</div>
+        <div>
+          <h1>SmartPyme Studio IA</h1>
+          <p>Creador de webs y apps con OpenAI</p>
+        </div>
+      </div>
+
+      <div class="status-card">
+        <span class="status-dot"></span>
+        <p>Servidor local activo</p>
+      </div>
+
+      <nav class="menu">
+        <button class="menu-item active"><span>✦</span> Crear proyecto</button>
+        <button class="menu-item"><span>◷</span> Historial</button>
+        <button class="menu-item"><span>▣</span> Plantillas</button>
+        <button class="menu-item"><span>⚙</span> Configuración</button>
+      </nav>
+    </aside>
+
+    <section class="workspace">
+      <header class="topbar">
+        <div class="hero-copy">
+          <span class="tag">IA conectada con OpenAI</span>
+          <h2>Crea sitios web, apps y sistemas para pymes usando inteligencia artificial</h2>
+          <p>
+            Transforma ideas en proyectos reales, con archivos HTML, CSS y JavaScript listos para revisar,
+            mejorar y presentar a clientes.
+          </p>
+        </div>
+
+        <div class="hero-badge">⚡ Premium Studio</div>
+      </header>
+
+      <section class="summary-grid" aria-label="Resumen del producto">
+        <article class="summary-card">
+          <strong>OpenAI conectado</strong>
+          <span>Generación avanzada de contenido y código</span>
+        </article>
+
+        <article class="summary-card">
+          <strong>Generador de proyectos</strong>
+          <span>Convierte instrucciones en archivos reales</span>
+        </article>
+
+        <article class="summary-card">
+          <strong>Vista previa automática</strong>
+          <span>Abre el proyecto generado en el navegador</span>
+        </article>
+
+        <article class="summary-card">
+          <strong>Control local</strong>
+          <span>Los archivos quedan guardados en tu computador</span>
+        </article>
+      </section>
+
+      <section class="creator-panel">
+        <div class="prompt-box">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-eyebrow">Asistente creativo</p>
+              <h3>Describe tu idea</h3>
+            </div>
+            <span class="panel-pill">OpenAI</span>
+          </div>
+
+          <label for="promptInput">Describe lo que quieres crear</label>
+
+          <textarea
+            id="promptInput"
+            placeholder="Ejemplo: Crea una landing page moderna para una ferretería llamada FerreNorte, con catálogo, botón de WhatsApp, sección de beneficios, despacho en Calama y diseño profesional."
+          ></textarea>
+
+          <div class="action-buttons">
+            <button id="proposalButton" class="action-button action-button-secondary" type="button">Generar propuesta</button>
+            <button id="createProjectButton" class="action-button action-button-primary" type="button">Crear proyecto real</button>
+          </div>
+        </div>
+
+        <div class="result-box">
+          <div class="result-header">
+            <h3>Respuesta de la IA</h3>
+            <span id="resultStatus">Esperando instrucción</span>
+          </div>
+
+          <pre id="resultOutput">Aquí aparecerá el resultado generado por SmartPyme Studio IA.</pre>
+
+          <div id="previewContainer" class="preview-container"></div>
+        </div>
+      </section>
+
+      <section class="workflow-section">
+        <div class="section-title">
+          <p class="panel-eyebrow">Flujo de trabajo</p>
+          <h3>Una experiencia ordenada desde la idea hasta los archivos</h3>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="workflow-step">
+            <span>01</span>
+            <h4>Describe tu idea</h4>
+            <p>Explica la web, app o sistema que deseas construir.</p>
+          </article>
+
+          <article class="workflow-step">
+            <span>02</span>
+            <h4>La IA analiza</h4>
+            <p>SmartPyme interpreta el rubro, objetivo, estructura y diseño necesario.</p>
+          </article>
+
+          <article class="workflow-step">
+            <span>03</span>
+            <h4>Se generan archivos</h4>
+            <p>La plataforma crea HTML, CSS y JavaScript dentro de una carpeta local.</p>
+          </article>
+
+          <article class="workflow-step">
+            <span>04</span>
+            <h4>Abres la vista previa</h4>
+            <p>Revisas el resultado en el navegador y luego puedes pedir mejoras.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="preview-info">
+        <div>
+          <h3>Qué hace esta plataforma</h3>
+          <p>
+            SmartPyme Studio IA permite escribir una instrucción, generar un proyecto web,
+            guardar los archivos en tu computador y abrir una vista previa desde el navegador.
+            Esta versión usa OpenAI para mejorar la calidad del código y del diseño generado.
+          </p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "mega-paquete-ia-tipo-lovable-smartpyme",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Base de conocimiento local para IA constructora de sistemas tipo SaaS.",
+  "scripts": {
+    "demo:router": "node ../03_router_intenciones/router_intenciones.mjs",
+    "demo:buscar": "node ../15_motor_busqueda_local/ejemplo_busqueda_local.mjs"
+  },
+  "keywords": [
+    "ia-local",
+    "smartpyme",
+    "saas",
+    "inventario",
+    "crm",
+    "constructor-apps"
+  ]
+}

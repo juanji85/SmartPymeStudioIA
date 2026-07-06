@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Producto",
+  "type": "object",
+  "required": [
+    "sku",
+    "nombre",
+    "stock_actual",
+    "stock_minimo"
+  ],
+  "properties": {
+    "sku": {
+      "type": "string",
+      "minLength": 2
+    },
+    "nombre": {
+      "type": "string",
+      "minLength": 2
+    },
+    "categoria": {
+      "type": "string"
+    },
+    "stock_actual": {
+      "type": "number",
+      "minimum": 0
+    },
+    "stock_minimo": {
+      "type": "number",
+      "minimum": 0
+    },
+    "costo_unitario": {
+      "type": "number",
+      "minimum": 0
+    },
+    "precio_venta": {
+      "type": "number",
+      "minimum": 0
+    }
+  }
+}

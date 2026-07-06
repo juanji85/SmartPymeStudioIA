@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "SmartPyme Norte",
+  "description": "Soluciones tecnológicas y software de gestión para pymes.",
+  "url": "https://smartpymenorte.cl",
+  "telephone": "+56 9 XXXX XXXX",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Calama",
+    "addressCountry": "CL"
+  },
+  "currenciesAccepted": "CLP",
+  "paymentAccepted": "Transferencia, tarjeta, pago online"
+}

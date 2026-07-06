@@ -1,0 +1,53 @@
+{
+  "roles": {
+    "superadministrador": {
+      "descripcion": "Control total del sistema. No debe poder eliminarse desde usuarios globales.",
+      "permisos": [
+        "crear",
+        "leer",
+        "editar",
+        "eliminar",
+        "configurar",
+        "auditar",
+        "respaldar"
+      ]
+    },
+    "administrador": {
+      "descripcion": "Administra módulos principales, usuarios operativos y reportes.",
+      "permisos": [
+        "crear",
+        "leer",
+        "editar",
+        "eliminar",
+        "reportar"
+      ]
+    },
+    "operador": {
+      "descripcion": "Registra operaciones diarias sin eliminar registros críticos.",
+      "permisos": [
+        "crear",
+        "leer",
+        "editar"
+      ]
+    },
+    "consulta": {
+      "descripcion": "Solo visualiza información y reportes autorizados.",
+      "permisos": [
+        "leer"
+      ]
+    },
+    "auditor": {
+      "descripcion": "Revisa trazabilidad y reportes sin modificar datos.",
+      "permisos": [
+        "leer",
+        "auditar"
+      ]
+    }
+  },
+  "reglas": [
+    "El superadministrador no puede ser eliminado desde la interfaz.",
+    "Toda eliminación debe solicitar confirmación.",
+    "Toda acción crítica debe registrarse en auditoría.",
+    "Los permisos del frontend no reemplazan validación del backend."
+  ]
+}

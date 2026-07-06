@@ -1,0 +1,21 @@
+{
+  "fuentes": [
+    "ChileCompra",
+    "Datos.gob.cl",
+    "CKAN DataStore"
+  ],
+  "usos_para_smartpyme": [
+    "catálogos referenciales",
+    "rubros frecuentes",
+    "productos frecuentes",
+    "servicios demandados",
+    "dashboards demo",
+    "reportes por comuna"
+  ],
+  "archivos_cache_recomendados": [
+    "rubros_detectados.json",
+    "productos_frecuentes.json",
+    "servicios_frecuentes.json",
+    "comunas_regiones.json"
+  ]
+}

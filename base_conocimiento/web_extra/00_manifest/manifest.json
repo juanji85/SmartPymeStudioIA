@@ -1,0 +1,35 @@
+{
+  "nombre": "SmartPyme Web Extra Knowledge Pack",
+  "version": "1.0.0",
+  "objetivo": "Aumentar la base de conocimiento local de SmartPyme Studio IA con archivos no solo JS, sino MD, JSON, YAML, SQL y ejemplos de integración.",
+  "formatos": [
+    ".md",
+    ".json",
+    ".yaml",
+    ".sql",
+    ".txt",
+    ".js"
+  ],
+  "fuentes_base": [
+    "ERPNext y Frappe Docs",
+    "OWASP Cheat Sheet Series",
+    "OpenAPI Specification",
+    "JSON Schema",
+    "Schema.org",
+    "ChileCompra API y Datos Abiertos",
+    "Datos.gob.cl CKAN/DataStore",
+    "ZKTeco SDK y documentación de biometría"
+  ],
+  "carpetas": [
+    "01_erp_y_modulos",
+    "02_seguridad_owasp",
+    "03_openapi_y_json_schema",
+    "04_datos_chile",
+    "05_biometria_asistencia",
+    "06_seo_schema_org",
+    "07_sql_modelos",
+    "08_checklists",
+    "09_integracion_motor"
+  ],
+  "recomendacion": "Copiar la carpeta web_extra dentro de C:\\xampp\\htdocs\\Proyectos\\SmartPymeStudioIA\\base_conocimiento y reemplazar smartpyme_local_engine.js por la versión incluida."
+}

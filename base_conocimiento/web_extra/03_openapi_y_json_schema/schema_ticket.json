@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ticket",
+  "type": "object",
+  "required": [
+    "folio",
+    "asunto",
+    "estado",
+    "prioridad"
+  ],
+  "properties": {
+    "folio": {
+      "type": "string"
+    },
+    "cliente": {
+      "type": "string"
+    },
+    "asunto": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "string"
+    },
+    "estado": {
+      "type": "string",
+      "enum": [
+        "Abierto",
+        "En proceso",
+        "En espera",
+        "Resuelto",
+        "Cerrado"
+      ]
+    },
+    "prioridad": {
+      "type": "string",
+      "enum": [
+        "Baja",
+        "Media",
+        "Alta",
+        "Crítica"
+      ]
+    }
+  }
+}

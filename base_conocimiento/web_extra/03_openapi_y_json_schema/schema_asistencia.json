@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Marca de asistencia",
+  "type": "object",
+  "required": [
+    "empleado_id",
+    "fecha",
+    "hora",
+    "tipo_marca",
+    "metodo"
+  ],
+  "properties": {
+    "empleado_id": {
+      "type": "integer"
+    },
+    "fecha": {
+      "type": "string",
+      "format": "date"
+    },
+    "hora": {
+      "type": "string"
+    },
+    "tipo_marca": {
+      "type": "string",
+      "enum": [
+        "Entrada",
+        "Salida"
+      ]
+    },
+    "metodo": {
+      "type": "string",
+      "enum": [
+        "Manual",
+        "Biometría",
+        "Importación CSV",
+        "API"
+      ]
+    },
+    "observacion": {
+      "type": "string"
+    }
+  }
+}

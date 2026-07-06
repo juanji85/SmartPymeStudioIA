@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ejemplo_001",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 1",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_002",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 2",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_003",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 3",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_004",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 4",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_005",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 5",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_006",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 6",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_007",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 7",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_008",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 8",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_009",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 9",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_010",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 10",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_011",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 11",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_012",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 12",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_013",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 13",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_014",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 14",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_015",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 15",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_016",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 16",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_017",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 17",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_018",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 18",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_019",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 19",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_020",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 20",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_021",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 21",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_022",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 22",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_023",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 23",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_024",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 24",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_025",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 25",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_026",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 26",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_027",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 27",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_028",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 28",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_029",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 29",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_030",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 30",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_031",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 31",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_032",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 32",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_033",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 33",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_034",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 34",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_035",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 35",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_036",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 36",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_037",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 37",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_038",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 38",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_039",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 39",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_040",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 40",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_041",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 41",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_042",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 42",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_043",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 43",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_044",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 44",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_045",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 45",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_046",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 46",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_047",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 47",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_048",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 48",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_049",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 49",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_050",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 50",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_051",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 51",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_052",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 52",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_053",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 53",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_054",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 54",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_055",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 55",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_056",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 56",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_057",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 57",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_058",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 58",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_059",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 59",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_060",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 60",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_061",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 61",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_062",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 62",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_063",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 63",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_064",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 64",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_065",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 65",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_066",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 66",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_067",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 67",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_068",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 68",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_069",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 69",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_070",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 70",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_071",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 71",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_072",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 72",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_073",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 73",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_074",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 74",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_075",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 75",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_076",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 76",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_077",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 77",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_078",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 78",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_079",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 79",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_080",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 80",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_081",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 81",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_082",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 82",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_083",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 83",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_084",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 84",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_085",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 85",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_086",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 86",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_087",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 87",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_088",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 88",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_089",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 89",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_090",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 90",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_091",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 91",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_092",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 92",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_093",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 93",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_094",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 94",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_095",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 95",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_096",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 96",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_097",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 97",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_098",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 98",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_099",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 99",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_100",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 100",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_101",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 101",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_102",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 102",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_103",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 103",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_104",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 104",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_105",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 105",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_106",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 106",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_107",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 107",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_108",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 108",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_109",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 109",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_110",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 110",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_111",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 111",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_112",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 112",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_113",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 113",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_114",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 114",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  },
+  {
+    "id": "ejemplo_115",
+    "entrada_usuario": "crear sistema inventario para una pyme ejemplo 115",
+    "intencion_correcta": "crear_sistema",
+    "respuesta_esperada": "Generar arquitectura, módulos, pantallas, base de datos y pasos.",
+    "archivos_contexto_sugeridos": [
+      "04_blueprints_proyectos",
+      "05_generadores_codigo",
+      "06_componentes_ui",
+      "07_modulos_saas",
+      "09_base_datos_sql"
+    ]
+  },
+  {
+    "id": "ejemplo_116",
+    "entrada_usuario": "hazme un dashboard moderno para una pyme ejemplo 116",
+    "intencion_correcta": "mejorar_diseno",
+    "respuesta_esperada": "Entregar layout, tarjetas, colores y componentes.",
+    "archivos_contexto_sugeridos": [
+      "06_componentes_ui",
+      "12_marketing_ventas"
+    ]
+  },
+  {
+    "id": "ejemplo_117",
+    "entrada_usuario": "necesito una tabla mysql para productos para una pyme ejemplo 117",
+    "intencion_correcta": "crear_bd",
+    "respuesta_esperada": "Entregar SQL con campos, índices y relaciones.",
+    "archivos_contexto_sugeridos": [
+      "09_base_datos_sql",
+      "08_backend_api"
+    ]
+  },
+  {
+    "id": "ejemplo_118",
+    "entrada_usuario": "corrige este error de login para una pyme ejemplo 118",
+    "intencion_correcta": "generar_codigo",
+    "respuesta_esperada": "Revisar causa y entregar código corregido.",
+    "archivos_contexto_sugeridos": [
+      "05_generadores_codigo",
+      "19_snippets_reutilizables"
+    ]
+  },
+  {
+    "id": "ejemplo_119",
+    "entrada_usuario": "haz una landing para vender el sistema para una pyme ejemplo 119",
+    "intencion_correcta": "marketing",
+    "respuesta_esperada": "Crear estructura y textos comerciales.",
+    "archivos_contexto_sugeridos": [
+      "12_marketing_ventas",
+      "13_documentacion_cliente"
+    ]
+  },
+  {
+    "id": "ejemplo_120",
+    "entrada_usuario": "quiero roles administrador operador consulta para una pyme ejemplo 120",
+    "intencion_correcta": "seguridad",
+    "respuesta_esperada": "Entregar matriz de permisos y validaciones.",
+    "archivos_contexto_sugeridos": [
+      "10_validacion_seguridad",
+      "18_checklists_produccion"
+    ]
+  }
+]

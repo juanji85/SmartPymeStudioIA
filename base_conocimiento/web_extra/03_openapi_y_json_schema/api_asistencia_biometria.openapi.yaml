@@ -1,0 +1,64 @@
+openapi: 3.1.0
+info:
+  title: SmartPyme Asistencia y Biometría API
+  version: 1.0.0
+  description: API base para personal, turnos, marcas y conexión futura con biometría.
+servers:
+  - url: http://localhost:3001/api
+paths:
+  /empleados:
+    get:
+      summary: Listar empleados
+      responses:
+        "200":
+          description: Lista de empleados
+    post:
+      summary: Crear empleado
+      responses:
+        "201":
+          description: Empleado creado
+  /asistencia/marcas:
+    get:
+      summary: Listar marcas de asistencia
+      responses:
+        "200":
+          description: Lista de marcas
+    post:
+      summary: Registrar marca manual o biométrica
+      responses:
+        "201":
+          description: Marca registrada
+  /biometria/configuracion:
+    get:
+      summary: Obtener configuración biométrica
+      responses:
+        "200":
+          description: Configuración actual
+    put:
+      summary: Guardar configuración biométrica
+      responses:
+        "200":
+          description: Configuración guardada
+components:
+  schemas:
+    MarcaAsistencia:
+      type: object
+      required: [empleado_id, fecha, hora, tipo_marca, metodo]
+      properties:
+        empleado_id:
+          type: integer
+        fecha:
+          type: string
+          format: date
+        hora:
+          type: string
+        tipo_marca:
+          type: string
+          enum: [entrada, salida]
+        metodo:
+          type: string
+          enum: [manual, biometria, importacion_csv, api]
+        dispositivo_id:
+          type: string
+        observacion:
+          type: string

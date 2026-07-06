@@ -1,0 +1,69 @@
+openapi: 3.1.0
+info:
+  title: SmartPyme Inventario API
+  version: 1.0.0
+  description: API base para productos, stock y movimientos.
+servers:
+  - url: http://localhost:3001/api
+paths:
+  /productos:
+    get:
+      summary: Listar productos
+      responses:
+        "200":
+          description: Lista de productos
+    post:
+      summary: Crear producto
+      responses:
+        "201":
+          description: Producto creado
+  /productos/{id}:
+    get:
+      summary: Obtener producto
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Producto encontrado
+    put:
+      summary: Actualizar producto
+      responses:
+        "200":
+          description: Producto actualizado
+    delete:
+      summary: Eliminar producto
+      responses:
+        "200":
+          description: Producto eliminado
+  /movimientos-stock:
+    post:
+      summary: Registrar entrada o salida de stock
+      responses:
+        "201":
+          description: Movimiento registrado
+components:
+  schemas:
+    Producto:
+      type: object
+      required: [sku, nombre, stock_actual, stock_minimo]
+      properties:
+        id:
+          type: integer
+        sku:
+          type: string
+        nombre:
+          type: string
+        categoria:
+          type: string
+        stock_actual:
+          type: number
+        stock_minimo:
+          type: number
+        costo_unitario:
+          type: number
+        precio_venta:
+          type: number

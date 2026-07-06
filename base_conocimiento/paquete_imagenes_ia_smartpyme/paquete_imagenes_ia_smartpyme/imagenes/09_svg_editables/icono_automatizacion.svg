@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0A1831"/>
+  <circle cx="256" cy="220" r="120" fill="#26C485"/>
+  <rect x="156" y="160" width="200" height="120" rx="24" fill="white" opacity="0.92"/>
+  <rect x="188" y="190" width="136" height="16" rx="8" fill="#0A1831"/>
+  <rect x="188" y="225" width="104" height="16" rx="8" fill="#0A1831" opacity="0.75"/>
+  <text x="256" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="white">Automatización</text>
+</svg>
